@@ -1,0 +1,1 @@
+[{"id":1,"alunno_id":1,"titolo":"Certificazione Python","votazione":85,"ente":"Coursera"},{"id":2,"alunno_id":1,"titolo":"Certificazione SQL","votazione":90,"ente":"Udemy"}]
